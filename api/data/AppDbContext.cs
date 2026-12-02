@@ -1,5 +1,6 @@
 
 
+using api.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace api.Data
@@ -10,6 +11,6 @@ namespace api.Data
         {
             
         }
-      
+         public DbSet<MainModel> MainPage {get; set;} 
     }
 }

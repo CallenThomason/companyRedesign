@@ -1,4 +1,6 @@
 using api.Data;
+using api.Repository;
+using api.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -9,6 +11,9 @@ builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("DatabaseConnection")));
+
+builder.Services.AddScoped<IMainRepository, MainRepository>(); 
+builder.Services.AddScoped<IMainServices, MainServices>(); 
 
 builder.Services.AddCors(options =>
 {
