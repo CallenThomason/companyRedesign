@@ -20,6 +20,9 @@ builder.Services.AddScoped<IMainServices, MainServices>();
 
 builder.Services.AddScoped<IPersonalRepository, PersonalRepository>();
 builder.Services.AddScoped<IPersonalServices, PersonalServices>(); 
+builder.Services.AddScoped<IReviewRepository, ReviewRepository>(); 
+builder.Services.AddScoped<IReviewServices, ReviewServices>(); 
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>

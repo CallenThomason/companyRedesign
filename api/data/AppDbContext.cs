@@ -17,6 +17,7 @@ namespace api.Data
         public DbSet<Contact> Contacts {get; set;}
 
         public DbSet<Personal> Personals {get; set;}
+        public DbSet<ReviewModel> Reviews {get; set;}
       
          public DbSet<MainModel> MainPage {get; set;} 
     }

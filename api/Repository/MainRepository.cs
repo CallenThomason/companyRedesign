@@ -13,7 +13,7 @@ namespace api.Repository
        private readonly AppDbContext _db;
        public MainRepository(AppDbContext db)
         {
-            _db = db; 
+            _db = db;
         }
 
         public async Task<MainModel> CreateAsync(MainModel page)
