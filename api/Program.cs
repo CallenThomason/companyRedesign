@@ -1,6 +1,6 @@
 using api.Data;
-using api.Repository;
 using api.Services;
+using api.Repository;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -12,6 +12,8 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("DatabaseConnection")));
 
+builder.Services.AddScoped<IContactRepository, ContactRepository>();
+builder.Services.AddScoped<IContactServices, ContactServices>();
 builder.Services.AddScoped<IMainRepository, MainRepository>(); 
 builder.Services.AddScoped<IMainServices, MainServices>(); 
 
