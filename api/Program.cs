@@ -14,6 +14,8 @@ builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(builder
 
 builder.Services.AddScoped<IContactRepository, ContactRepository>();
 builder.Services.AddScoped<IContactServices, ContactServices>();
+builder.Services.AddScoped<IMainRepository, MainRepository>(); 
+builder.Services.AddScoped<IMainServices, MainServices>(); 
 
 builder.Services.AddCors(options =>
 {
