@@ -49,10 +49,10 @@ namespace api.Services
             personal.Button_txt = dto.Button_txt;
 
 
-            _repository.CreatePersonalAsync(personal);
+           // _repository.CreatePersonalAsync(personal);
 
             Personal saved = await _repository.CreatePersonalAsync(personal);
-            return ToDto(personal);
+            return ToDto(saved);
         }
 
         //Helper

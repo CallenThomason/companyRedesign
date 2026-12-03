@@ -32,10 +32,15 @@ namespace api.Controllers
             }
             return Ok(found); 
         }
+         [HttpPost("create")]
         public async Task<ActionResult<ResponseReviewDto>> Create([FromBody] CreateReviewDto dto)
         {
             ResponseReviewDto page = await _services.CreateAsync(dto); 
             return CreatedAtAction(nameof(GetById), new {id = page.Id}, page); 
         }
+
+        //  "name": "Hannah R.", 
+    //"review": "“JB Auto Glass came by a couple of months ago to check out what looked like a chip on my front windshield. However, come to find out, it was a chip from the past that had already been filled. They were so honest and didn't charge me a dime for my stupidity! They were also so attentive and flexible when I reached out to them. I will definitely be calling them again in the future for any glass needs!”"
+        
     }
 }

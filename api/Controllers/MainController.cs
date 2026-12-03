@@ -32,10 +32,21 @@ namespace api.Controllers
             }
             return Ok(found); 
         }
+        [HttpPost("create")]
         public async Task<ActionResult<MainDto>> Create([FromBody] MainCreateDto dto)
         {
             MainDto page = await _services.CreateAsync(dto); 
             return CreatedAtAction(nameof(GetById), new {id = page.Id}, page); 
         }
+//         {
+//     "header": "Quality Auto Glass Without The High Price",
+//     "supportTitleOne": "Wind Shield Replacement",
+//     "supportTitleTwo":  "Wind Shield Repair",
+//     "supportTextOne": "Proffessional Care with Quality You Can Trust", 
+//     "supportTextTwo": "Repair Minor Chips and Cracks Before They Spread",
+//     "callHeader": "Ready To Get Back On The Road", 
+//     "callText": "Let An Experienced Technician Take Care of Your Auto Glass Needs",
+//     "buttonText": "Free Quote Today"
+// }
     }
 }

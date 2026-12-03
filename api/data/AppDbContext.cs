@@ -20,5 +20,6 @@ namespace api.Data
         public DbSet<ReviewModel> Reviews {get; set;}
       
          public DbSet<MainModel> MainPage {get; set;} 
+         public DbSet<InfoModel> Info {get; set;}
     }
 }
