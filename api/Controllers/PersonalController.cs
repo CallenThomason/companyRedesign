@@ -44,6 +44,14 @@ namespace api.Controllers
             return CreatedAtAction(nameof(GetById), new { id = personal.Id }, personal);
         }
 
+    //      "header": "About Us",
+    // "header2": "Our Mission",
+    // "header2_tag":  "JB AutoGlass aims to bring the most affordable and highest quality AutoGlass to the central valley. Even when times are tough we aim to keep our prices fair and affordable, while giving customers the experience that they deserve.  ",
+    // "header3": "Meet The Founder", 
+    // "header3_tag": "Where do you think the JB in JB AutoGlass comes from? Jeremy Blancarte of course! He started JB autoGlass in 2006, and has been working in the auto glass industry for well over 20 years. He is an active member in his community, spending his weekends attending Trap Shoots and helping out at his local VFW. ",
+    // "name": "Jeremy Blancarte", 
+    // "button_txt": "Schedule Free Quote!"
+
 
     }
 }

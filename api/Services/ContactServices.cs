@@ -49,10 +49,10 @@ namespace api.Services
             contact.Call = dto.Call;
             contact.Phone = dto.Phone;
 
-            _repository.CreateContactAsync(contact);
+           // _repository.CreateContactAsync(contact);
 
             Contact saved = await _repository.CreateContactAsync(contact);
-            return ToDto(contact);
+            return ToDto(saved);
         }
 
         //Helper

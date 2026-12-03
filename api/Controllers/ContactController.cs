@@ -44,5 +44,13 @@ namespace api.Controllers
             ResponseContactDTO contact = await _services.CreateAsync(dto);
             return CreatedAtAction(nameof(GetById), new { id = contact.Id }, contact);
         }
-    }
+    //      "header": "GET IN TOUCH",
+    // "tagline1": "Have Questions Or Need A Quote?",
+    // "tagline2":  "Send a Message and We'd be Happy To Help!",
+    // "social": "Proffessional Care with Quality You Can Trust", 
+    // "location": "Repair Minor Chips and Cracks Before They Spread",
+    // "loc_Tagline": "Ready To Get Back On The Road", 
+    // "call": "Let An Experienced Technician Take Care of Your Auto Glass Needs",
+    // "phone": "Free Quote Today"
+     }
 }

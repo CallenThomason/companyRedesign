@@ -25,7 +25,8 @@ namespace api.Services
           
             page.SupportTextOne = dto.SupportTextOne; 
             page.SupportTextTwo = dto.SupportTextTwo;
-            page.SupportTitleOne = dto.SupportTitleTwo;
+            page.SupportTitleOne = dto.SupportTitleOne;
+            page.SupportTitleTwo = dto.SupportTitleTwo; 
             page.CallHeader = dto.CallHeader; 
             page.CallText = dto.CallText; 
             page.ButtonText = dto.ButtonText; 
@@ -59,7 +60,8 @@ namespace api.Services
            
             dto.SupportTextOne = main.SupportTextOne; 
             dto.SupportTextTwo = main.SupportTextTwo;
-            dto.SupportTitleOne = main.SupportTitleTwo;
+            dto.SupportTitleOne = main.SupportTitleOne;
+            dto.SupportTitleTwo = main.SupportTitleTwo; 
             dto.CallHeader = main.CallHeader; 
             dto.CallText = main.CallText; 
             dto.ButtonText = main.ButtonText; 
