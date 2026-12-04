@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black">
+    <header>
+        <nav id="nav" class="flex items-center justify-between relative px-6 py-5 text-2xl lg:gap-18 lg:justify-center bg-black text-white p-5  font-mono list-none">
+
+            <button id="hamburger" class="lg:hidden flex flex-col gap-2">
+                <span class="h-1 w-6 bg-white"></span>
+                <span class="h-1 w-6 bg-white"></span>
+                <span class="h-1 w-6 bg-white"></span>
+            </button>
+
+            <a href="./index.html"><img src="/assets/Camouflage Auto Glass Emblem.png" alt="JB Auto Glass" class="lg:w-60 lg:h-25 w-30 h-20"></a>
+
+            <div class="w-6"></div>
+
+            <div id="nav2" class="hidden absolute top-full left-0 z-50 w-full flex-col items-center bg-black p-6 gap-16 lg:static lg:flex lg:w-auto lg:flex-row lg:p-0">
+                <div class="text-center text-2xl">
+                    <p>Call Us For A Free Quote</p>
+                    <p class="text-yellow-300 font-sans font-bold text-center">(209)662-0840</p>
+                </div>
+                <ul class="flex flex-col items-center gap-6 list-none lg:flex-row lg:gap-8">
+                    <li><a href="./contact.html">Contact-Us</a></li>
+                    <li><a href="./info.html">Info</a></li>
+                    <li><a href="./personal.html">About Us</a></li>
+                    <li><a href="./reviews.html">Reviews</a></li>  
+                </ul>
+            </div>
+            
+        </nav>
+    </header>
+
+    <footer class="bg-zinc-600 flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap items-center justify-center gap-8 sm:gap-x-12 sm:gap-y-6 lg:gap-12 p-6 text-white">
+
+        <img src="/assets/Camouflage Auto Glass Emblem.png" alt="JB Auto Glass" class="sm:order-1 w-60 h-30">
+
+        <div class="order-2 sm:order-5 flex items-center gap-4">
+            <img src="/assets/fb2.png" alt="Facebook" class="w-15 h-15">
+            <img src="/assets/linkdin.png" alt="Linkdin" class="w-15 h-15">
+        </div>
+
+        <div class="order-3 sm:order-2 flex flex-col gap-1 text-center sm:text-left">
+            <p>848 Reynolds Ave,</p>
+            <p>Ripon, CA 96366,</p>
+            <p>United States</p>
+        </div>
+
+        <div class="hidden sm:block lg:hidden sm:order-3 w-full h-0" aria-hidden="true"></div>
+
+        <div class="order-4 sm:order-4 flex flex-col text-center gap-1 sm:text-left">
+            <div class="flex flex-col gap-1 text-center sm:text-left">
+                <a href="./contact.html">Contact Us</a>
+                <a href="./info.html">Info Center</a>
+                <a href="./personal.html">About Us</a>
+                <a href="./reviews.html">Reviews</a>
+            </div> 
+        </div>
+
+        <p class="order-5 sm:order-6 text-sm text-center lg:w-auto sm:w-full lg:ml-0 lg:mr-0 ml-16 mr-16">Copyright 2026 Riponautoglassrepair. All rights Reserved</p>
+    </footer>
+</body>
+</html>
