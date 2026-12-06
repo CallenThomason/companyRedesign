@@ -21,7 +21,7 @@ const createCard = (review: ReviewPage):HTMLElement =>{
 
     const paragraph = document.createElement("p"); 
     paragraph.textContent = review.review; 
-    paragraph.className = "col-span-2 text-sm lg:text-md"
+    paragraph.className = "col-span-2 text-base lg:text-md"
 
     card.appendChild(name);
     card.appendChild(stars); 
