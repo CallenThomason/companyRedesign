@@ -39,6 +39,7 @@ const loadPage = (page: InfoPage): void => {
 
     const firstSubText = document.createElement("p"); 
     firstSubText.textContent = page.subTextOne; 
+    firstSubText.className = "mx-13"
 
     first.appendChild(firstTitle);
     first.appendChild(firstSubText); 
@@ -51,7 +52,7 @@ const loadPage = (page: InfoPage): void => {
 
     const secondSubText = document.createElement("p"); 
     secondSubText.textContent = page.subTextTwo; 
-
+    secondSubText.className = "mx-13"
     second.appendChild(secondTitle);
     second.appendChild(secondSubText); 
 
@@ -63,7 +64,7 @@ const loadPage = (page: InfoPage): void => {
 
     const thirdSubText = document.createElement("p"); 
     thirdSubText.textContent = page.subTextThree; 
-
+    thirdSubText.className = "mx-13"
     third.appendChild(thirdTitle);
     third.appendChild(thirdSubText); 
 
@@ -75,13 +76,13 @@ const loadPage = (page: InfoPage): void => {
 
     const fourthSubText = document.createElement("p"); 
     fourthSubText.textContent = page.subTextFour; 
-
+    fourthSubText.className = "mx-13"
     fourth.appendChild(fourthTitle);
     fourth.appendChild(fourthSubText); 
 
     const whyText = document.createElement("p"); 
     whyText.textContent = page.choice; 
-    whyText.className = "font-normal text-sm lg:text-xl mx-auto max-w-150 pb-12"; 
+    whyText.className = "font-normal text-base lg:text-xl mx-auto max-w-150 pb-12"; 
 
 
     

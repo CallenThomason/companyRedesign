@@ -27,6 +27,7 @@ const loadPage = (page) => {
     firstTitle.className = "text-2xl md:text-4xl font-semibold px-4 py-2 p-2";
     const firstSubText = document.createElement("p");
     firstSubText.textContent = page.subTextOne;
+    firstSubText.className = "mx-13";
     first.appendChild(firstTitle);
     first.appendChild(firstSubText);
     const second = document.createElement("h2");
@@ -35,6 +36,7 @@ const loadPage = (page) => {
     secondTitle.className = "text-2xl md:text-4xl font-semibold px-4 py-2 p-2";
     const secondSubText = document.createElement("p");
     secondSubText.textContent = page.subTextTwo;
+    secondSubText.className = "mx-13";
     second.appendChild(secondTitle);
     second.appendChild(secondSubText);
     const third = document.createElement("h2");
@@ -43,6 +45,7 @@ const loadPage = (page) => {
     thirdTitle.className = "text-2xl md:text-4xl font-semibold px-4 py-2 p-2";
     const thirdSubText = document.createElement("p");
     thirdSubText.textContent = page.subTextThree;
+    thirdSubText.className = "mx-13";
     third.appendChild(thirdTitle);
     third.appendChild(thirdSubText);
     const fourth = document.createElement("h2");
@@ -51,11 +54,12 @@ const loadPage = (page) => {
     fourthTitle.className = "text-2xl md:text-4xl font-semibold px-4 py-2 p-2";
     const fourthSubText = document.createElement("p");
     fourthSubText.textContent = page.subTextFour;
+    fourthSubText.className = "mx-13";
     fourth.appendChild(fourthTitle);
     fourth.appendChild(fourthSubText);
     const whyText = document.createElement("p");
     whyText.textContent = page.choice;
-    whyText.className = "font-normal text-sm lg:text-xl mx-auto max-w-150 pb-12";
+    whyText.className = "font-normal text-base lg:text-xl mx-auto max-w-150 pb-12";
     title.appendChild(header);
     title.appendChild(header2);
     title.appendChild(paragraph);
