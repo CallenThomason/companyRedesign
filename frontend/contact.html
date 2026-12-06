@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
+
 <body class="bg-black">
     <header>
-        <nav id="nav" class="flex items-center justify-between relative px-6 py-5 text-2xl lg:gap-18 lg:justify-center bg-black text-white p-5  font-mono list-none">
+        <nav id="nav"
+            class="flex items-center justify-between relative px-6 py-5 text-2xl lg:gap-18 lg:justify-center bg-black text-white p-5  font-mono list-none">
 
             <button id="hamburger" class="lg:hidden flex flex-col gap-2">
                 <span class="h-1 w-6 bg-white"></span>
@@ -16,11 +19,13 @@
                 <span class="h-1 w-6 bg-white"></span>
             </button>
 
-            <a href="./index.html"><img src="/assets/Camouflage Auto Glass Emblem.png" alt="JB Auto Glass" class="lg:w-60 lg:h-25 w-30 h-20"></a>
+            <a href="./index.html"><img src="/assets/Camouflage Auto Glass Emblem.png" alt="JB Auto Glass"
+                    class="lg:w-60 lg:h-25 w-30 h-20"></a>
 
             <div class="w-6"></div>
 
-            <div id="nav2" class="hidden absolute top-full left-0 z-50 w-full flex-col items-center bg-black p-6 gap-16 lg:static lg:flex lg:w-auto lg:flex-row lg:p-0">
+            <div id="nav2"
+                class="hidden absolute top-full left-0 z-50 w-full flex-col items-center bg-black p-6 gap-16 lg:static lg:flex lg:w-auto lg:flex-row lg:p-0">
                 <div class="text-center text-2xl">
                     <p>Call Us For A Free Quote</p>
                     <p class="text-yellow-300 font-sans font-bold text-center">(209)662-0840</p>
@@ -29,29 +34,49 @@
                     <li><a href="./contact.html">Contact-Us</a></li>
                     <li><a href="./info.html">Info</a></li>
                     <li><a href="./personal.html">About Us</a></li>
-                    <li><a href="./reviews.html">Reviews</a></li>  
+                    <li><a href="./reviews.html">Reviews</a></li>
                 </ul>
             </div>
-            
+
         </nav>
     </header>
 
-    <main class="text-white p-4">
-           <div class="grid">
-        <h1 id="header"></h1>
-        <form class="flex flex-col">
-           <div class="flex flex-col bg-slate-200 w-auto max-w-100 rounded-2xl">
-            <input type="text" placeholder="Name*" class=" text-slate-500 bg-white rounded-lg w-auto max-w-90 p-2 mx-4 my-2">
-            <input  type="text" placeholder="Phone Number*" class=" text-slate-500 bg-white rounded-lg w-auto max-w-90 p-2 mx-4 my-2">
-            <input  type="text" placeholder="Email*" class=" text-slate-500 bg-white rounded-lg w-auto max-w-90 p-2 mx-4  my-2">
-           <textarea  placeholder="Message* "class="w-full h-32 p-2 pt-6 border rounded-lg resize-none text-slate-700 bg-white w-auto max-w-90 p-2 mx-4 my-2"></textarea>
-          </div>
-           <button type="submit" class="flex items-center justify-center w-auto max-w-50 mx-20 mt-5 mb-20 bg-yellow-300 text-slate-900 pt-2 pb-2 pl-16 pr-16 rounded-xl font-bold">Submit</button>
-        </form>
+    <main class="grid grid-cols-1 lg:grid-cols-2 text-white p-4 lg:gap-8">
+        <div class="grid mx-auto">
+            <h1 id="header" class="py-2"></h1>
+            <form class="flex flex-col">
+                <div class="flex flex-col bg-slate-200 w-auto max-w-100 rounded-2xl">
+                    <input type="text" placeholder="Name*"
+                        class=" text-slate-500 bg-white rounded-lg w-auto max-w-90 p-2 mx-4 my-2">
+                    <input type="text" placeholder="Phone Number*"
+                        class=" text-slate-500 bg-white rounded-lg w-auto max-w-90 p-2 mx-4 my-2">
+                    <input type="text" placeholder="Email*"
+                        class=" text-slate-500 bg-white rounded-lg w-auto max-w-90 p-2 mx-4  my-2">
+                    <textarea placeholder="Message* "
+                        class="w-auto h-32 p-2 pt-6 border rounded-lg resize-none text-slate-700 bg-white w-auto max-w-90 p-2 mx-4 my-2"></textarea>
+                </div>
+                <button type="submit"
+                    class="flex items-center justify-center w-auto max-w-50 mx-20 mt-5 mb-20 bg-yellow-300 text-slate-900 pt-2 pb-2 pl-16 pr-16 rounded-xl font-bold">Submit</button>
+            </form>
         </div>
+        <div class="p-4 lg:py-20 mx-auto">
+            <div class="hidden lg:block">
+            <p class="font-semibold text-lg">Connect with Us on Social Media!</p>
+            <div class="order-2 sm:order-5 flex items-center gap-10 py-4 mx-10">
+                <img src="/assets/fb2.png" alt="Facebook" class="w-15 h-15">
+                <img src="/assets/linkdin.png" alt="Linkdin" class="w-15 h-15">
+            </div>
+            </div>
+            <h2 class="font-bold text-4xl mt-4">Our Location</h2>
+            <p class="mx-2">848 Reynolds Ave, Ripon, CA 96366, United States </p>
+            <h2 class="font-bold text-5xl mt-4">Call Us</h2>
+            <h3 class="text-yellow-300 font-sans font-bold mx-2 text-4xl md:text-5xl">(209)662-0840</h3>
+        </div>
+
     </main>
 
-    <footer class="bg-zinc-600 flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap items-center justify-center gap-8 sm:gap-x-12 sm:gap-y-6 lg:gap-12 p-6 text-white">
+    <footer
+        class="bg-zinc-600 flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap items-center justify-center gap-8 sm:gap-x-12 sm:gap-y-6 lg:gap-12 p-6 text-white">
 
         <img src="/assets/Camouflage Auto Glass Emblem.png" alt="JB Auto Glass" class="sm:order-1 w-60 h-30">
 
@@ -74,11 +99,13 @@
                 <a href="./info.html">Info Center</a>
                 <a href="./personal.html">About Us</a>
                 <a href="./reviews.html">Reviews</a>
-            </div> 
+            </div>
         </div>
 
-        <p class="order-5 sm:order-6 text-sm text-center lg:w-auto sm:w-full lg:ml-0 lg:mr-0 ml-16 mr-16">Copyright 2026 Riponautoglassrepair. All rights Reserved</p>
+        <p class="order-5 sm:order-6 text-sm text-center lg:w-auto sm:w-full lg:ml-0 lg:mr-0 ml-16 mr-16">Copyright 2026
+            Riponautoglassrepair. All rights Reserved</p>
     </footer>
-     <script type="module" src="../js/contactpage.js"></script>
+    <script type="module" src="../js/contactpage.js"></script>
 </body>
+
 </html>
