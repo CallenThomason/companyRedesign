@@ -8,6 +8,14 @@ const support2 = document.getElementById("support2");
 const road = document.getElementById("road");
 const roadsupport = document.getElementById("roadSupport");
 const mainButton = document.getElementById("main-button");
+const navLinks = document.getElementById("nav-links");
+const hamburgetButton = document.getElementById("hamburger");
+hamburgetButton?.addEventListener("click", toggleMenu);
+let hidden = false;
+function toggleMenu() {
+    navLinks?.classList.toggle('block');
+    navLinks?.classList.toggle('flex');
+}
 const createMain = (main) => {
     const title = document.createElement("h1");
     title.textContent = main.header.slice(0, main.header.length / 2 - 1);
