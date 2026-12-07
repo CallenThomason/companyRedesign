@@ -20,6 +20,21 @@ const roadsupport = document.getElementById("roadSupport") as HTMLParagraphEleme
 
 const mainButton = document.getElementById("main-button") as HTMLButtonElement;
 
+const navLinks = document.getElementById("nav-links");
+
+const hamburgetButton = document.getElementById("hamburger"); 
+
+hamburgetButton?.addEventListener("click", toggleMenu); 
+let hidden = false; 
+function toggleMenu(){
+    
+    navLinks?.classList.toggle('block');
+    navLinks?.classList.toggle('flex'); 
+    
+    
+   
+}
+
 const createMain = (main: MainPage):void => {
     
     const title = document.createElement("h1");
