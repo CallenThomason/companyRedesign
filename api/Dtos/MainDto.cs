@@ -9,7 +9,7 @@ namespace api.Dtos
     {
          public int Id {get; set; }
         public string Header { get; set; } = string.Empty;
-            public string SupportTitleOne { get; set; } = string.Empty;
+        public string SupportTitleOne { get; set; } = string.Empty;
         public string SupportTitleTwo { get; set; } = string.Empty;
         public string SupportTextOne { get; set; } = string.Empty;
         public string SupportTextTwo { get; set; } = string.Empty;
