@@ -16,6 +16,5 @@ namespace api.Models
         public string CallHeader { get; set; } = string.Empty;
         public string CallText { get; set; } = string.Empty;
         public string ButtonText { get; set; } = string.Empty;
-
     }
 }

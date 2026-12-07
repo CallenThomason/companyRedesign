@@ -8,7 +8,7 @@
 </head>
 <body class="bg-black">
     <header>
-        <nav id="nav" class="flex items-center justify-between relative px-6 py-5 text-2xl lg:gap-18 lg:justify-center bg-black text-white p-5  font-mono list-none">
+        <nav id="nav" class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-5 text-2xl lg:gap-18 lg:justify-center bg-black text-white p-5  font-mono list-none">
 
             <button id="hamburger" class="lg:hidden flex flex-col gap-2">
                 <span class="h-1 w-6 bg-white"></span>
@@ -36,26 +36,30 @@
         </nav>
     </header>
     <main>
-        <section class="min-h-screen bg-[url('../assets/car2.png')] bg-cover bg-center">
-            <h1 class="text-center text-white pt-75 text-6xl font-bold">PlaceHolder</h1>
+        <section class="min-h-screen bg-[url('../assets/car3.png')] bg-cover bg-no-repeat bg-center">
+            <h1 id="about-title" class="text-center text-white pt-75 lg:text-7xl text-5xl font-bold"></h1>
         </section>
 
         <section class="flex text-center justify-center gap-30 mt-15">
             <div class="text-white">
-                <h2 class="font-bold text-5xl">Placeholder</h2>
-                <p>PlaceHolder</p>
+                <h2 id="mission" class="font-bold lg:text-5xl text-4xl"></h2>
+                <p id="mission-text" class="mt-5 lg:ml-40 lg:mr-40 ml-20 mr-20 text-left"></p>
             </div>
-            <img src="/assets/jeremy.png" alt="Jeremy" class="rounded-xl">
+            <img src="/assets/jeremy.png" alt="Jeremy" class="rounded-xl mr-50 hidden lg:block">
         </section>
-        <section class="flex text-center justify-center gap-30 mt-15">
-            <div>
-                <img src="/assets/JeremyHeadShot.png" alt="Jeremy" class="rounded-xl h-70 w-50">
-                <p class="text-white font-bold mt-10 text-3xl">PlaceHolder</p>
+        <section class="flex lg:flex-row flex-col lg:items-start items-center justify-center gap-10 lg:gap-50 w-fit mx-auto px-6 mt-15">
+            <div class="flex flex-col items-center shrink-0">
+                <img src="/assets/JeremyHeadShot.png" alt="Jeremy" class="rounded-xl h-70 w-55 object-cover lg:mx-0 mx-auto">
+                <p id="founder" class="text-white font-bold mt-10 text-3xl text-center"></p>
             </div>
-            <div class="text-white">
-                <h2 class="font-bold text-5xl">Placeholder</h2>
-                <p>PlaceHolder</p>
+            <div class="text-white ">
+                <h2 id="greeting" class="font-bold lg:text-5xl text-3xl text-yellow-300 text-center"></h2>
+                <p id="greeting-text" class="mt-5 text-left max-w-md lg:ml-0 lg:mr-0 ml-10 mr-10"></p>
             </div>
+        </section>
+
+        <section>
+            <button type="click" class="flex items-center justify-center mx-auto mt-8 mb-10 bg-yellow-300 lg:pt-3 lg:pb-3 lg:pl-16 lg:pr-16 md:pt-5 md:pb-5 md:pl-25 md:pr-25  pt-3 pb-3 pl-8 pr-8 rounded-xl font-bold lg:text-sm lg:text-3xl text-2xl"><a id="about-button" href="/frontend/contact.html"></a></button>
         </section>
     </main>
 
@@ -87,5 +91,6 @@
 
         <p class="order-5 sm:order-6 text-sm text-center lg:w-auto sm:w-full lg:ml-0 lg:mr-0 ml-16 mr-16">Copyright 2026 Riponautoglassrepair. All rights Reserved</p>
     </footer>
+    <script type="module" src="../js/aboutpage.js"></script>
 </body>
 </html>
